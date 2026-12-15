@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mauro Telani | Cybersecurity, Web Development &amp; Business in Belarus</title>
-<meta name="description" content="Mauro Telani specializes in cybersecurity, SEO, social media marketing and web development. Based in Minsk since 1996, he supports businesses in Belarus and EU–Belarus trade.">
+<title>Mauro Telani | AI Automation, Cybersecurity &amp; Business in Belarus</title>
+<meta name="description" content="Mauro Telani develops autonomous AI bots and specializes in cybersecurity, secure communications and web development. Based in Minsk, Belarus, since 1996.">
 <link rel="canonical" href="https://mtelani.com/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://mtelani.com/">
-<meta property="og:title" content="Mauro Telani | Cybersecurity, Web Development &amp; Business in Belarus">
-<meta property="og:description" content="Mauro Telani specializes in cybersecurity, SEO, social media marketing and web development. Based in Minsk since 1996, he supports businesses in Belarus and EU–Belarus trade.">
+<meta property="og:title" content="Mauro Telani | AI Automation, Cybersecurity &amp; Business in Belarus">
+<meta property="og:description" content="Mauro Telani develops autonomous AI bots and specializes in cybersecurity, secure communications and web development. Based in Minsk, Belarus, since 1996.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,7 +23,7 @@
     "familyName": "Telani",
     "alternateName": "Мауро Телани",
     "url": "https://mtelani.com/",
-    "description": "Mauro Telani specializes in cybersecurity, SEO, social media marketing and web development. Based in Minsk since 1996, he supports businesses in Belarus and EU–Belarus trade.",
+    "description": "Mauro Telani develops autonomous AI bots and specializes in cybersecurity, secure communications and web development. Based in Minsk, Belarus, since 1996.",
     "sameAs": [
       "https://belarossa.com/#founder",
       "https://www.linkedin.com/in/maurotelani/",
@@ -273,9 +273,20 @@ h2.section-title {
 /* ── EXPERTISE CARDS ─────────────────────────────────────────────────────── */
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
   gap: 20px;
 }
+
+@media (min-width:640px) and (max-width:959px) {
+  .cards-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .cards-grid .card:first-child { grid-column:1/-1; }
+}
+@media (min-width:960px) {
+  .cards-grid { grid-template-columns:repeat(6,minmax(0,1fr)); }
+  .cards-grid .card { grid-column:span 2; }
+  .cards-grid .card:nth-child(n+4) { grid-column:span 3; }
+}
+.hero-tagline { white-space:pre-line; }
 
 .card {
   background: var(--card);
@@ -554,9 +565,11 @@ html { scroll-padding-top: 78px; }
 <!-- ── HERO ─────────────────────────────────────────────────────────────────── -->
 <section id="hero">
   <div>
-    <div class="hero-tag" data-i18n="hero_tag">IT · Marketing · Business</div>
+    <div class="hero-tag" data-i18n="hero_tag">AI · IT · Business</div>
     <h1 class="hero-name" data-i18n="hero_name">Mauro Telani</h1>
-    <p class="hero-tagline" data-i18n="hero_tagline">I specialize in cybersecurity, SEO, social media marketing, and website and software development. I’ve lived in Minsk since 1996. I help companies manage operations in Belarus and handle imports and exports between Belarus and the EU.</p>
+    <p class="hero-tagline" data-i18n="hero_tagline">I develop autonomous AI bots to automate business operations, sales and investment workflows in crypto and stock markets. I also specialize in cybersecurity, secure communications, software and web development, SEO and social media marketing.
+
+Based in Minsk since 1996, I help companies manage local operations in Belarus and handle imports and exports between Belarus and the EU.</p>
     <div class="hero-location">
       <span>Minsk, Belarus</span>
       <span class="sep">↔</span>
@@ -637,14 +650,23 @@ html { scroll-padding-top: 78px; }
     <div class="card">
       <span class="card-icon">🤖</span>
       <div class="card-year" data-i18n="exp_ai_year">&nbsp;</div>
-      <h3 class="card-title" data-i18n="exp_ai_title">AI Automation</h3>
-      <p class="card-desc" data-i18n="exp_ai_desc">
-        AI integration for automating both digital and physical operations: production lines, factory management, logistics, and business processes. Replacing repetitive or error-prone tasks with autonomous systems that run consistently 24/7 — from a website workflow to a full industrial plant.
-      </p>
+      <h3 class="card-title" data-i18n="exp_ai_title">AI Automation and Autonomous Bots</h3>
+      <p class="card-desc" data-i18n="exp_ai_desc">I integrate AI into sales, logistics and production processes. I also build autonomous bots to automate investment workflows in crypto and stock markets.</p>
       <div class="card-tags">
         <span class="tag">Industry 4.0</span>
         <span class="tag">Process Automation</span>
         <span class="tag">AI Agents</span>
+        <span class="tag">IoT</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="card-icon" aria-hidden="true">🏠</span>
+      <div class="card-year">&nbsp;</div>
+      <h3 class="card-title" data-i18n="exp_home_title">Small-scale Automation for Business and Home</h3>
+      <p class="card-desc" data-i18n="exp_home_desc">I use Home Assistant to connect sensors and devices in offices, shops and homes. I automate lighting and climate control, track energy use and set up alerts for unusual readings.</p>
+      <div class="card-tags">
+        <span class="tag">Home Assistant</span>
         <span class="tag">IoT</span>
       </div>
     </div>
@@ -812,8 +834,8 @@ const T = {
     nav_projects:        "Projects",
     nav_contact:         "Contact",
     hero_name:           "Mauro Telani",
-    hero_tag:            "IT · Marketing · Business",
-    hero_tagline:        "I specialize in cybersecurity, SEO, social media marketing, and website and software development. I’ve lived in Minsk since 1996. I help companies manage operations in Belarus and handle imports and exports between Belarus and the EU.",
+    hero_tag:            "AI · IT · Business",
+    hero_tagline:        "I develop autonomous AI bots to automate business operations, sales and investment workflows in crypto and stock markets. I also specialize in cybersecurity, secure communications, software and web development, SEO and social media marketing.\n\nBased in Minsk since 1996, I help companies manage local operations in Belarus and handle imports and exports between Belarus and the EU.",
     hero_cta_contact:    "Get in touch",
     hero_cta_expertise:  "Expertise",
     exp_label:           "Expertise",
@@ -831,8 +853,10 @@ const T = {
     exp_blockchain_title:"Blockchain & Tokens",
     exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: token issuance & management, treasury, automations, and technical best practices.",
     exp_ai_year:         " ",
-    exp_ai_title:        "AI Automation",
-    exp_ai_desc:         "AI integration for automating both digital and physical operations: production lines, factory management, logistics, and business processes. Replacing repetitive or error-prone tasks with autonomous systems that run consistently 24/7 — from a website workflow to a full industrial plant.",
+    exp_ai_title:        "AI Automation and Autonomous Bots",
+    exp_ai_desc:         "I integrate AI into sales, logistics and production processes. I also build autonomous bots to automate investment workflows in crypto and stock markets.",
+    exp_home_title: "Small-scale Automation for Business and Home",
+    exp_home_desc: "I use Home Assistant to connect sensors and devices in offices, shops and homes. I automate lighting and climate control, track energy use and set up alerts for unusual readings.",
     exp_music_title: "Music and Entertainment",
     exp_music_desc: "I write and produce songs and develop entertainment projects for audiences in Russia and Belarus. I also handle music marketing, digital distribution and rights management on major streaming platforms.",
     proj_label:          "Portfolio",
@@ -857,8 +881,8 @@ const T = {
     nav_projects:        "Progetti",
     nav_contact:         "Contatti",
     hero_name:           "Mauro Telani",
-    hero_tag:            "IT · Marketing · Impresa",
-    hero_tagline:        "Mi occupo di sicurezza informatica, SEO, social media marketing e sviluppo di siti web e software. Vivo a Minsk dal 1996 e affianco le aziende sul posto nella gestione delle attività in Bielorussia e nelle operazioni di import ed export tra la Bielorussia e l’Unione europea.",
+    hero_tag:            "IA · IT · Impresa",
+    hero_tagline:        "Sviluppo bot autonomi basati sull’IA per automatizzare i processi aziendali, le attività commerciali e le operazioni di investimento in criptovalute e in borsa. Mi occupo anche di sicurezza informatica e delle comunicazioni, sviluppo di software e siti web, SEO e social media marketing.\n\nVivo a Minsk dal 1996 e affianco le aziende sul posto nella gestione delle attività in Bielorussia e dell’import-export tra la Bielorussia e l’Unione europea.",
     hero_cta_contact:    "Contattami",
     hero_cta_expertise:  "Competenze",
     exp_label:           "Competenze",
@@ -876,8 +900,10 @@ const T = {
     exp_blockchain_title:"Blockchain & Token",
     exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: emissione e gestione token, treasury, automazioni e best practice tecniche.",
     exp_ai_year:         " ",
-    exp_ai_title:        "Automazione con IA",
-    exp_ai_desc:         "Integrazione di intelligenza artificiale per automatizzare processi digitali e fisici: linee di produzione, gestione di fabbriche, logistica e flussi aziendali. Sistemi autonomi che sostituiscono le attività ripetitive e soggette a errore, operando 24/7 in modo consistente — da un workflow web a un impianto industriale completo.",
+    exp_ai_title:        "Automazione con IA e bot autonomi",
+    exp_ai_desc:         "Integro l’IA nei processi di vendita, logistica e produzione. Sviluppo anche bot autonomi per automatizzare le attività di investimento sui mercati azionari e delle criptovalute.",
+    exp_home_title: "Microautomazioni per aziende e casa",
+    exp_home_desc: "Con Home Assistant collego sensori e dispositivi in uffici, negozi e abitazioni. Automatizzo luci e climatizzazione, monitoro i consumi energetici e configuro avvisi in caso di anomalie.",
     exp_music_title: "Musica e intrattenimento",
     exp_music_desc: "Scrivo e produco canzoni e sviluppo progetti di intrattenimento per il pubblico russo e bielorusso. Seguo anche la promozione musicale, la distribuzione digitale e la gestione dei diritti sulle principali piattaforme di streaming.",
     proj_label:          "Portfolio",
@@ -902,8 +928,8 @@ const T = {
     nav_projects:        "Проекты",
     nav_contact:         "Контакты",
     hero_name:           "Мауро Телани",
-    hero_tag:            "ИТ · Маркетинг · Бизнес",
-    hero_tagline:        "Специализируюсь на информационной безопасности, SEO, продвижении в социальных сетях, разработке сайтов и программного обеспечения. С 1996 года живу в Минске. На месте помогаю компаниям вести бизнес в Беларуси и организовывать импорт и экспорт между Беларусью и ЕС.",
+    hero_tag:            "ИИ · ИТ · Бизнес",
+    hero_tagline:        "Разрабатываю автономных ИИ-ботов для автоматизации бизнес-процессов, продаж и инвестиционных операций на фондовом и криптовалютном рынках. Занимаюсь кибербезопасностью, защитой коммуникаций, разработкой ПО и сайтов, SEO и продвижением в соцсетях.\n\nС 1996 года живу в Минске. На месте помогаю компаниям вести бизнес в Беларуси и организовывать импорт и экспорт между Беларусью и ЕС.",
     hero_cta_contact:    "Связаться",
     hero_cta_expertise:  "Компетенции",
     exp_label:           "Компетенции",
@@ -921,8 +947,10 @@ const T = {
     exp_blockchain_title:"Блокчейн и токены",
     exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: выпуск и управление токенами, казначейство, автоматизации и технические лучшие практики.",
     exp_ai_year:         " ",
-    exp_ai_title:        "ИИ-автоматизация",
-    exp_ai_desc:         "Интеграция искусственного интеллекта для автоматизации цифровых и физических процессов: производственные линии, управление предприятиями, логистика и бизнес-процессы. Автономные системы, работающие 24/7 без ошибок — от веб-воркфлоуа до полноценного промышленного предприятия.",
+    exp_ai_title:        "Автоматизация и автономные ИИ-боты",
+    exp_ai_desc:         "Внедряю ИИ в продажи, логистику и производство. Создаю автономных ботов для автоматизации инвестиционных операций на фондовом и криптовалютном рынках.",
+    exp_home_title: "Автоматизация повседневных задач для бизнеса и дома",
+    exp_home_desc: "С помощью Home Assistant объединяю датчики и устройства в офисах, магазинах и жилых помещениях. Автоматизирую освещение и управление климатом, настраиваю мониторинг энергопотребления и уведомления об отклонениях.",
     exp_music_title: "Музыка и развлечения",
     exp_music_desc: "Пишу и продюсирую песни, создаю развлекательные проекты для аудитории России и Беларуси. Занимаюсь продвижением музыки, цифровой дистрибуцией и управлением правами на крупнейших стриминговых платформах.",
     proj_label:          "Портфолио",
