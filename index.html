@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mauro Telani | BELAROSSA Creator &amp; Producer · IT Consultant</title>
-<meta name="description" content="Mauro Telani is the songwriter and producer behind BELAROSSA, a Russian-language pop and dance project. Based in Minsk since 1996, he advises on Belarus, IT and blockchain.">
+<title>Mauro Telani | Cybersecurity, Web Development &amp; Business in Belarus</title>
+<meta name="description" content="Mauro Telani specializes in cybersecurity, SEO, social media marketing and web development. Based in Minsk since 1996, he supports businesses in Belarus and EU–Belarus trade.">
 <link rel="canonical" href="https://mtelani.com/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://mtelani.com/">
-<meta property="og:title" content="Mauro Telani | Creator and Producer of BELAROSSA">
-<meta property="og:description" content="Mauro Telani is the songwriter and producer behind BELAROSSA, a Russian-language pop and dance project. Based in Minsk since 1996, he advises on Belarus, IT and blockchain.">
+<meta property="og:title" content="Mauro Telani | Cybersecurity, Web Development &amp; Business in Belarus">
+<meta property="og:description" content="Mauro Telani specializes in cybersecurity, SEO, social media marketing and web development. Based in Minsk since 1996, he supports businesses in Belarus and EU–Belarus trade.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,7 +23,7 @@
     "familyName": "Telani",
     "alternateName": "Мауро Телани",
     "url": "https://mtelani.com/",
-    "description": "Mauro Telani is the songwriter and producer behind BELAROSSA, a Russian-language pop and dance project. Based in Minsk since 1996, he advises on Belarus, IT and blockchain.",
+    "description": "Mauro Telani specializes in cybersecurity, SEO, social media marketing and web development. Based in Minsk since 1996, he supports businesses in Belarus and EU–Belarus trade.",
     "sameAs": [
       "https://belarossa.com/#founder",
       "https://www.linkedin.com/in/maurotelani/",
@@ -512,16 +512,10 @@ html { scroll-padding-top: 78px; }
 #hero { gap: clamp(32px,6vw,100px); min-height: min(92svh,900px); }
 .portrait { width:min(36vw,420px); flex:none; border-radius:24px; box-shadow:0 0 90px #ab142331; }
 .portrait img { display:block; width:100%; height:auto; border-radius:inherit; }
-.portrait:hover { box-shadow:0 0 90px #ab142360; }
 .hero-tagline { color:#c5d0e2; }
 .proj-header { flex-wrap:wrap; gap:10px; }
-#music { grid-column:1/-1; display:grid; grid-template-columns: min(24%,210px) 1fr; align-content:center; column-gap: 5%; background:linear-gradient(115deg,#230e1a,var(--card)); }
-.album { grid-row:1/3; align-self:center; }
-#music img { display:block; width:100%; height:auto; border-radius:6px; }
-#music h3 { width:min(220px,100%); }
-#music .proj-header { align-self:end; }
-#music .proj-desc { max-width:65ch; font-size:16px; }
 @media (min-width:901px) {
+  .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   #hero { text-align:left; }
   .hero-location,.hero-cta { justify-content:flex-start; }
   h1.hero-name { font-size:clamp(54px,6.4vw,88px); }
@@ -534,9 +528,6 @@ html { scroll-padding-top: 78px; }
   .hero-cta { margin-top:22px; }
 }
 @media (max-width:600px) {
-  #music { display:flex; align-items:center; padding:22px; }
-  .album { width:min(100%,245px); }
-  #music .proj-header { align-self:center; justify-content:center; flex-direction:column; }
   .nav-logo { font-size:18px; }
   .lang-switcher { margin-left:8px; }
   .hero-location { flex-wrap:wrap; gap:5px; font-size:12px; }
@@ -563,11 +554,9 @@ html { scroll-padding-top: 78px; }
 <!-- ── HERO ─────────────────────────────────────────────────────────────────── -->
 <section id="hero">
   <div>
-    <div class="hero-tag" data-i18n="hero_tag">Minsk · Belarus · Since 1996</div>
+    <div class="hero-tag" data-i18n="hero_tag">IT · Marketing · Business</div>
     <h1 class="hero-name" data-i18n="hero_name">Mauro Telani</h1>
-    <p class="hero-tagline" data-i18n="hero_tagline">
-      I created BELAROSSA, where I write and produce pop songs in Russian. Based in Minsk since 1996, I also advise companies on IT, blockchain and doing business in Belarus.
-    </p>
+    <p class="hero-tagline" data-i18n="hero_tagline">I specialize in cybersecurity, SEO, social media marketing, and website and software development. I’ve lived in Minsk since 1996. I help companies manage operations in Belarus and handle imports and exports between Belarus and the EU.</p>
     <div class="hero-location">
       <span>Minsk, Belarus</span>
       <span class="sep">↔</span>
@@ -578,7 +567,7 @@ html { scroll-padding-top: 78px; }
       <a href="#expertise" class="btn btn-outline" data-i18n="hero_cta_expertise">Expertise</a>
     </div>
   </div>
-  <a class="portrait" href="#music"><img src="/mauro-telani-neon.webp" width="1254" height="1254" alt="Mauro Telani" fetchpriority="high"></a>
+  <div class="portrait"><img src="/mauro-telani-neon.webp" width="1254" height="1254" alt="Mauro Telani" fetchpriority="high"></div>
 </section>
 
 <div class="section-divider"></div>
@@ -621,10 +610,8 @@ html { scroll-padding-top: 78px; }
     <div class="card">
       <span class="card-icon">💻</span>
       <div class="card-year" data-i18n="exp_it_year">Since 1995</div>
-      <h3 class="card-title" data-i18n="exp_it_title">IT Consultant</h3>
-      <p class="card-desc" data-i18n="exp_it_desc">
-        Software architecture, API integrations, and security. Practising since 1995.
-      </p>
+      <h3 class="card-title" data-i18n="exp_it_title">Cybersecurity and Web Development</h3>
+      <p class="card-desc" data-i18n="exp_it_desc">I develop websites and software, integrate APIs and help companies protect their systems and reach customers through search and social media.</p>
       <div class="card-tags">
         <span class="tag">Architecture</span>
         <span class="tag">APIs</span>
@@ -662,6 +649,16 @@ html { scroll-padding-top: 78px; }
       </div>
     </div>
 
+    <div class="card">
+      <span class="card-icon" aria-hidden="true">🎵</span>
+      <div class="card-year">&nbsp;</div>
+      <h3 class="card-title" data-i18n="exp_music_title">Music and Entertainment</h3>
+      <p class="card-desc" data-i18n="exp_music_desc">I write and produce songs and develop entertainment projects for audiences in Russia and Belarus. I also handle music marketing, digital distribution and rights management on major streaming platforms.</p>
+      <div class="card-tags">
+        <a class="proj-link" href="#music">BELAROSSA ↓</a>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -669,19 +666,10 @@ html { scroll-padding-top: 78px; }
 
 <!-- ── PROJECTS ──────────────────────────────────────────────────────────────── -->
 <section id="projects">
-  <div class="section-label" data-i18n="proj_label">Projects</div>
-  <h2 class="section-title" data-i18n="proj_title">Selected work</h2>
+  <div class="section-label" data-i18n="proj_label">Portfolio</div>
+  <h2 class="section-title" data-i18n="proj_title">Personal Projects</h2>
 
   <div class="projects-grid">
-
-    <div class="proj-card" id="music">
-      <a class="album" href="https://belarossa.com/"><img src="/ep-yu-cover.webp" width="1000" height="1000" alt="BELAROSSA · Ю" loading="lazy"></a>
-      <div class="proj-header">
-        <h3><img src="/logo-sm.webp" width="600" height="200" alt="BELAROSSA"></h3>
-        <a href="https://belarossa.com" target="_blank" rel="noopener" class="proj-link">belarossa.com</a>
-      </div>
-      <p class="proj-desc" data-i18n="proj_bellarossa_desc">In BELAROSSA, Mauro Telani pairs melodic pop with dance rhythms in songs about love, memory and the choices we make. Listen to the debut EP «Ю» and watch the music videos.</p>
-    </div>
 
     <div class="proj-card">
       <div class="proj-header">
@@ -697,17 +685,15 @@ html { scroll-padding-top: 78px; }
       </div>
     </div>
 
-    <div class="proj-card">
+    <div class="proj-card" id="music">
       <div class="proj-header">
-        <div class="proj-name">Fanshap</div>
-        <a href="https://fanshap.com" target="_blank" rel="noopener" class="proj-link">fanshap.com ↗</a>
+        <div class="proj-name">BELAROSSA</div>
+        <a href="https://belarossa.com/" target="_blank" rel="noopener" class="proj-link">belarossa.com ↗</a>
       </div>
-      <p class="proj-desc" data-i18n="proj_fanshap_desc">
-        Fan engagement and rewards platform.
-      </p>
+      <p class="proj-desc" data-i18n="proj_bellarossa_desc">BELAROSSA is my Russian-language pop and dance project. I write and produce the songs and manage their promotion and distribution.</p>
       <div class="card-tags">
-        <span class="tag">Web3</span>
-        <span class="tag">Fan Engagement</span>
+        <span class="tag">Pop</span>
+        <span class="tag">Dance</span>
       </div>
     </div>
 
@@ -826,8 +812,8 @@ const T = {
     nav_projects:        "Projects",
     nav_contact:         "Contact",
     hero_name:           "Mauro Telani",
-    hero_tag:            "Minsk · Belarus · Since 1996",
-    hero_tagline:        "I created BELAROSSA, where I write and produce pop songs in Russian. Based in Minsk since 1996, I also advise companies on IT, blockchain and doing business in Belarus.",
+    hero_tag:            "IT · Marketing · Business",
+    hero_tagline:        "I specialize in cybersecurity, SEO, social media marketing, and website and software development. I’ve lived in Minsk since 1996. I help companies manage operations in Belarus and handle imports and exports between Belarus and the EU.",
     hero_cta_contact:    "Get in touch",
     hero_cta_expertise:  "Expertise",
     exp_label:           "Expertise",
@@ -839,19 +825,20 @@ const T = {
     exp_business_title:  "Business Consulting",
     exp_business_desc:   "Business setup & management consulting in Belarus and Italy (selected sectors): from feasibility and permits to operations and scale-up.",
     exp_it_year:         "Since 1995",
-    exp_it_title:        "IT Consultant",
-    exp_it_desc:         "Software architecture, API integrations, and security. Practising since 1995.",
+    exp_it_title:        "Cybersecurity and Web Development",
+    exp_it_desc:         "I develop websites and software, integrate APIs and help companies protect their systems and reach customers through search and social media.",
     exp_blockchain_year: " ",
     exp_blockchain_title:"Blockchain & Tokens",
     exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: token issuance & management, treasury, automations, and technical best practices.",
     exp_ai_year:         " ",
     exp_ai_title:        "AI Automation",
     exp_ai_desc:         "AI integration for automating both digital and physical operations: production lines, factory management, logistics, and business processes. Replacing repetitive or error-prone tasks with autonomous systems that run consistently 24/7 — from a website workflow to a full industrial plant.",
-    proj_label:          "Personal Projects",
+    exp_music_title: "Music and Entertainment",
+    exp_music_desc: "I write and produce songs and develop entertainment projects for audiences in Russia and Belarus. I also handle music marketing, digital distribution and rights management on major streaming platforms.",
+    proj_label:          "Portfolio",
     proj_title:          "Personal Projects",
     proj_belarusvc_desc: "Platform for expats: life in Belarus, venture capital and business development.",
-    proj_bellarossa_desc: "In BELAROSSA, Mauro Telani pairs melodic pop with dance rhythms in songs about love, memory and the choices we make. Listen to the debut EP «Ю» and watch the music videos.",
-    proj_fanshap_desc:   "Fan engagement and rewards platform.",
+    proj_bellarossa_desc: "BELAROSSA is my Russian-language pop and dance project. I write and produce the songs and manage their promotion and distribution.",
     proj_bot_desc:       "AI-powered autonomous trading bot on Solana.",
     proj_hunter_status:  "Alpha · Testing",
     proj_hunter_desc:    "Standalone bot hunting Solana memecoins by volume spikes and momentum. Currently in development — alpha version under testing, will be released once stable enough.",
@@ -870,8 +857,8 @@ const T = {
     nav_projects:        "Progetti",
     nav_contact:         "Contatti",
     hero_name:           "Mauro Telani",
-    hero_tag:            "Minsk · Bielorussia · Dal 1996",
-    hero_tagline:        "Ho creato BELAROSSA, il progetto per cui scrivo e produco canzoni pop in russo. Vivo a Minsk dal 1996 e offro consulenza alle aziende su informatica, blockchain e attività in Bielorussia.",
+    hero_tag:            "IT · Marketing · Impresa",
+    hero_tagline:        "Mi occupo di sicurezza informatica, SEO, social media marketing e sviluppo di siti web e software. Vivo a Minsk dal 1996 e affianco le aziende sul posto nella gestione delle attività in Bielorussia e nelle operazioni di import ed export tra la Bielorussia e l’Unione europea.",
     hero_cta_contact:    "Contattami",
     hero_cta_expertise:  "Competenze",
     exp_label:           "Competenze",
@@ -883,19 +870,20 @@ const T = {
     exp_business_title:  "Consulenza Aziendale",
     exp_business_desc:   "Consulenza per l'avvio e la gestione in Bielorussia e Italia (settori selezionati): dalla fattibilità e permessi alle operazioni e scale-up.",
     exp_it_year:         "Dal 1995",
-    exp_it_title:        "Consulente IT",
-    exp_it_desc:         "Architettura software, integrazioni API e sicurezza. Attivo dal 1995.",
+    exp_it_title:        "Sicurezza informatica e sviluppo web",
+    exp_it_desc:         "Sviluppo siti web e software, integro API e aiuto le aziende a proteggere i sistemi e a raggiungere i clienti tramite i motori di ricerca e i social.",
     exp_blockchain_year: " ",
     exp_blockchain_title:"Blockchain & Token",
     exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: emissione e gestione token, treasury, automazioni e best practice tecniche.",
     exp_ai_year:         " ",
     exp_ai_title:        "Automazione con IA",
     exp_ai_desc:         "Integrazione di intelligenza artificiale per automatizzare processi digitali e fisici: linee di produzione, gestione di fabbriche, logistica e flussi aziendali. Sistemi autonomi che sostituiscono le attività ripetitive e soggette a errore, operando 24/7 in modo consistente — da un workflow web a un impianto industriale completo.",
-    proj_label:          "Progetti personali",
+    exp_music_title: "Musica e intrattenimento",
+    exp_music_desc: "Scrivo e produco canzoni e sviluppo progetti di intrattenimento per il pubblico russo e bielorusso. Seguo anche la promozione musicale, la distribuzione digitale e la gestione dei diritti sulle principali piattaforme di streaming.",
+    proj_label:          "Portfolio",
     proj_title:          "Progetti personali",
     proj_belarusvc_desc: "Piattaforma per expat: vita in Bielorussia, venture capital e sviluppo business.",
-    proj_bellarossa_desc: "Con BELAROSSA, Mauro Telani unisce melodie pop e ritmi dance per raccontare storie d’amore, ricordi e scelte di vita. Ascolta l’EP di debutto «Ю» e guarda i videoclip.",
-    proj_fanshap_desc:   "Piattaforma di fan engagement e premi.",
+    proj_bellarossa_desc: "BELAROSSA è il mio progetto pop e dance in lingua russa. Scrivo e produco i brani e ne curo la promozione e la distribuzione.",
     proj_bot_desc:       "Bot di trading autonomo AI su Solana.",
     proj_hunter_status:  "Alfa · In test",
     proj_hunter_desc:    "Bot standalone per la caccia alle memecoin su Solana tramite picchi di volume e momentum. Attualmente in sviluppo — versione alfa in fase di test, verrà pubblicato appena sarà sufficientemente sicuro.",
@@ -914,8 +902,8 @@ const T = {
     nav_projects:        "Проекты",
     nav_contact:         "Контакты",
     hero_name:           "Мауро Телани",
-    hero_tag:            "Минск · Беларусь · С 1996 года",
-    hero_tagline:        "Я создал музыкальный проект BELAROSSA, для которого пишу и продюсирую поп-песни на русском языке. С 1996 года живу в Минске. Консультирую компании по вопросам ИТ, блокчейна и ведения бизнеса в Беларуси.",
+    hero_tag:            "ИТ · Маркетинг · Бизнес",
+    hero_tagline:        "Специализируюсь на информационной безопасности, SEO, продвижении в социальных сетях, разработке сайтов и программного обеспечения. С 1996 года живу в Минске. На месте помогаю компаниям вести бизнес в Беларуси и организовывать импорт и экспорт между Беларусью и ЕС.",
     hero_cta_contact:    "Связаться",
     hero_cta_expertise:  "Компетенции",
     exp_label:           "Компетенции",
@@ -927,19 +915,20 @@ const T = {
     exp_business_title:  "Бизнес-консалтинг",
     exp_business_desc:   "Консультации по открытию и управлению бизнесом в Беларуси и Италии (выбранные секторы): от технико-экономического обоснования до масштабирования.",
     exp_it_year:         "С 1995 года",
-    exp_it_title:        "IT-консультант",
-    exp_it_desc:         "Архитектура программного обеспечения, API-интеграции и безопасность. В сфере с 1995 года.",
+    exp_it_title:        "Информационная безопасность и веб-разработка",
+    exp_it_desc:         "Разрабатываю сайты и программы, интегрирую API, помогаю компаниям защищать системы и привлекать клиентов через поиск и соцсети.",
     exp_blockchain_year: " ",
     exp_blockchain_title:"Блокчейн и токены",
     exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: выпуск и управление токенами, казначейство, автоматизации и технические лучшие практики.",
     exp_ai_year:         " ",
     exp_ai_title:        "ИИ-автоматизация",
     exp_ai_desc:         "Интеграция искусственного интеллекта для автоматизации цифровых и физических процессов: производственные линии, управление предприятиями, логистика и бизнес-процессы. Автономные системы, работающие 24/7 без ошибок — от веб-воркфлоуа до полноценного промышленного предприятия.",
-    proj_label:          "Личные проекты",
+    exp_music_title: "Музыка и развлечения",
+    exp_music_desc: "Пишу и продюсирую песни, создаю развлекательные проекты для аудитории России и Беларуси. Занимаюсь продвижением музыки, цифровой дистрибуцией и управлением правами на крупнейших стриминговых платформах.",
+    proj_label:          "Портфолио",
     proj_title:          "Личные проекты",
     proj_belarusvc_desc: "Платформа для экспатов: жизнь в Беларуси, венчурный капитал и развитие бизнеса.",
-    proj_bellarossa_desc: "В песнях BELAROSSA Мауро Телани (Mauro Telani) соединяет поп-мелодии и танцевальные ритмы. Это истории о любви, памяти и выборе. Слушайте дебютный мини-альбом «Ю» и смотрите клипы.",
-    proj_fanshap_desc:   "Платформа вовлечённости фанатов и вознаграждений.",
+    proj_bellarossa_desc: "BELAROSSA — мой русскоязычный проект в жанрах поп и танцевальной музыки. Я пишу и продюсирую песни, занимаюсь их продвижением и дистрибуцией.",
     proj_bot_desc:       "Автономный ИИ-бот для торговли на Solana.",
     proj_hunter_status:  "Альфа · Тестируется",
     proj_hunter_desc:    "Автономный бот для поиска мемкоинов Solana по всплескам объёма и импульсу. В настоящее время в разработке — тестируется альфа-версия, будет опубликован после достижения достаточной стабильности.",
