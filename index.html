@@ -68,7 +68,7 @@
   --accent:   #4a7fff;
   --gold:     #c9a84c;
   --text:     #dce6f5;
-  --muted:    #7a8faa;
+  --muted:    #a5b3c9;
   --dim:      #3d5070;
   --green:    #22c55e;
   --yellow:   #eab308;
@@ -335,7 +335,7 @@ h3.card-title {
 /* ── PROJECTS ─────────────────────────────────────────────────────────────── */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 20px;
 }
 
@@ -505,13 +505,49 @@ footer a:hover { color: var(--text); }
 @media (max-width: 480px) {
   .hero-cta { flex-direction: column; align-items: center; }
 }
+
+html { scroll-padding-top: 78px; }
+.nav-logo { display:flex; align-items:center; }
+.nav-logo img { margin-right:10px; }
+#hero { gap: clamp(32px,6vw,100px); min-height: min(92svh,900px); }
+.portrait { width:min(36vw,420px); flex:none; border-radius:24px; box-shadow:0 0 90px #ab142331; }
+.portrait img { display:block; width:100%; height:auto; border-radius:inherit; }
+.portrait:hover { box-shadow:0 0 90px #ab142360; }
+.hero-tagline { color:#c5d0e2; }
+.proj-header { flex-wrap:wrap; gap:10px; }
+#music { grid-column:1/-1; display:grid; grid-template-columns: min(24%,210px) 1fr; align-content:center; column-gap: 5%; background:linear-gradient(115deg,#230e1a,var(--card)); }
+.album { grid-row:1/3; align-self:center; }
+#music img { display:block; width:100%; height:auto; border-radius:6px; }
+#music h3 { width:min(220px,100%); }
+#music .proj-header { align-self:end; }
+#music .proj-desc { max-width:65ch; font-size:16px; }
+@media (min-width:901px) {
+  #hero { text-align:left; }
+  .hero-location,.hero-cta { justify-content:flex-start; }
+  h1.hero-name { font-size:clamp(54px,6.4vw,88px); }
+  #hero > div { max-width:min(48vw,600px); }
+}
+@media (max-width:900px) {
+  #hero { flex-direction:column-reverse; padding:98px 5% 56px; gap:22px; }
+  .portrait { width:clamp(144px,39vw,235px); }
+  .hero-tag,.hero-tagline,h1.hero-name { margin-bottom:16px; }
+  .hero-cta { margin-top:22px; }
+}
+@media (max-width:600px) {
+  #music { display:flex; align-items:center; padding:22px; }
+  .album { width:min(100%,245px); }
+  #music .proj-header { align-self:center; justify-content:center; flex-direction:column; }
+  .nav-logo { font-size:18px; }
+  .lang-switcher { margin-left:8px; }
+  .hero-location { flex-wrap:wrap; gap:5px; font-size:12px; }
+}
 </style>
 </head>
 <body>
 
 <!-- ── NAV ──────────────────────────────────────────────────────────────────── -->
 <nav>
-  <div class="nav-logo">M<span>.</span>Telani</div>
+  <a class="nav-logo" href="#hero"><img src="/mt-symbol.png" width="27" height="36" alt="">M<span>.</span>Telani</a>
   <ul class="nav-links">
     <li><a href="#expertise" data-i18n="nav_expertise">Expertise</a></li>
     <li><a href="#projects"  data-i18n="nav_projects">Projects</a></li>
@@ -542,6 +578,7 @@ footer a:hover { color: var(--text); }
       <a href="#expertise" class="btn btn-outline" data-i18n="hero_cta_expertise">Expertise</a>
     </div>
   </div>
+  <a class="portrait" href="#music"><img src="/face-mauro-480.webp" width="480" height="480" alt="Mauro Telani · BELAROSSA" fetchpriority="high"></a>
 </section>
 
 <div class="section-divider"></div>
@@ -637,9 +674,10 @@ footer a:hover { color: var(--text); }
 
   <div class="projects-grid">
 
-    <div class="proj-card">
+    <div class="proj-card" id="music">
+      <a class="album" href="https://belarossa.com/"><img src="/ep-yu-cover.webp" width="1000" height="1000" alt="BELAROSSA · Ю" loading="lazy"></a>
       <div class="proj-header">
-        <div class="proj-name">BELAROSSA</div>
+        <h3><img src="/logo-sm.webp" width="600" height="200" alt="BELAROSSA"></h3>
         <a href="https://belarossa.com" target="_blank" rel="noopener" class="proj-link">belarossa.com</a>
       </div>
       <p class="proj-desc" data-i18n="proj_bellarossa_desc">In BELAROSSA, Mauro Telani pairs melodic pop with dance rhythms in songs about love, memory and the choices we make. Listen to the debut EP «Ю» and watch the music videos.</p>
