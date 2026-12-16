@@ -3,18 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mauro Telani | AI Automation, Cybersecurity &amp; Business in Belarus</title>
-<meta name="description" content="Mauro Telani develops autonomous AI bots and specializes in cybersecurity, secure communications and web development. Based in Minsk, Belarus, since 1996.">
+<title>Minsk, Belarus | Business, Software &amp; AI · Mauro Telani</title>
+<meta name="description" content="Based in Minsk, Belarus since 1996, Mauro Telani supports business setup, local operations, software development, AI automation and music production.">
 <link rel="canonical" href="https://mtelani.com/">
+<link rel="alternate" hreflang="en" href="https://mtelani.com/">
+<link rel="alternate" hreflang="it" href="https://mtelani.com/it/">
+<link rel="alternate" hreflang="ru" href="https://mtelani.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://mtelani.com/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://mtelani.com/">
-<meta property="og:title" content="Mauro Telani | AI Automation, Cybersecurity &amp; Business in Belarus">
-<meta property="og:description" content="Mauro Telani develops autonomous AI bots and specializes in cybersecurity, secure communications and web development. Based in Minsk, Belarus, since 1996.">
-<script type="application/ld+json">
-{
+<meta property="og:title" content="Minsk, Belarus | Business, Software &amp; AI · Mauro Telani">
+<meta property="og:description" content="Based in Minsk, Belarus since 1996, Mauro Telani supports business setup, local operations, software development, AI automation and music production.">
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "url": "https://mtelani.com/",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://mtelani.com/#mauro-telani",
@@ -23,7 +25,7 @@
     "familyName": "Telani",
     "alternateName": "Мауро Телани",
     "url": "https://mtelani.com/",
-    "description": "Mauro Telani develops autonomous AI bots and specializes in cybersecurity, secure communications and web development. Based in Minsk, Belarus, since 1996.",
+    "description": "Based in Minsk, Belarus since 1996, Mauro Telani supports business setup, local operations, software development, AI automation and music production.",
     "sameAs": [
       "https://belarossa.com/#founder",
       "https://www.linkedin.com/in/maurotelani/",
@@ -35,9 +37,10 @@
       "name": "BELAROSSA",
       "url": "https://belarossa.com/"
     }
-  }
-}
-</script>
+  },
+  "url": "https://mtelani.com/",
+  "inLanguage": "en"
+}</script>
 <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png?v=2">
 <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png?v=2">
 <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png?v=2">
@@ -60,518 +63,32 @@
 <meta name="theme-color" content="#080b12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg:       #080b12;
-  --surface:  #0e1320;
-  --card:     #121929;
-  --border:   #1c2840;
-  --accent:   #4a7fff;
-  --gold:     #c9a84c;
-  --text:     #dce6f5;
-  --muted:    #a5b3c9;
-  --dim:      #3d5070;
-  --green:    #22c55e;
-  --yellow:   #eab308;
-  --red:      #ef4444;
-  --radius:   6px;
-}
-
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-html { scroll-behavior: smooth; font-size: 16px; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
-
-a { color: inherit; text-decoration: none; }
-
-/* ── NAV ─────────────────────────────────────────────────────────────────── */
-nav {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 100;
-  display: flex;
-  align-items: center;
-  padding: 0 5%;
-  height: 64px;
-  background: rgba(8, 11, 18, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(28, 40, 64, 0.6);
-}
-
-.nav-logo {
-  font-family: 'DM Serif Display', serif;
-  font-size: 22px;
-  color: #fff;
-  letter-spacing: 0.02em;
-  margin-right: auto;
-}
-.nav-logo span { color: var(--gold); }
-
-.nav-links {
-  display: flex;
-  gap: 32px;
-  list-style: none;
-}
-
-.nav-links a {
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
-  transition: color 0.2s;
-}
-.nav-links a:hover { color: var(--text); }
-
-.lang-switcher {
-  display: flex;
-  gap: 4px;
-  margin-left: 32px;
-}
-
-.lang-btn {
-  background: none;
-  border: 1px solid var(--dim);
-  color: var(--muted);
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  padding: 4px 9px;
-  border-radius: 3px;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-.lang-btn:hover { border-color: var(--muted); color: var(--text); }
-.lang-btn.active { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.08); }
-
-/* ── HERO ────────────────────────────────────────────────────────────────── */
-#hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 120px 5% 80px;
-  position: relative;
-  overflow: hidden;
-}
-
-#hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse 70% 60% at 50% 40%, rgba(74,127,255,0.07) 0%, transparent 70%),
-    radial-gradient(ellipse 40% 30% at 80% 20%, rgba(201,168,76,0.05) 0%, transparent 60%);
-  pointer-events: none;
-}
-
-.hero-tag {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold);
-  border: 1px solid rgba(201,168,76,0.3);
-  padding: 6px 16px;
-  border-radius: 20px;
-  margin-bottom: 28px;
-}
-
-h1.hero-name {
-  font-family: 'DM Serif Display', serif;
-  font-size:min(11.5vw,72px);
-  display:flex; align-items:center; gap:.18em;
-  font-weight: 400;
-  color: #fff;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  margin-bottom: 24px;
-}
-
-.hero-name img { width:1.04em; height:auto; flex:none; }
-.hero-tagline {
-  font-size: clamp(14px, 2vw, 18px);
-  font-weight: 300;
-  color: var(--muted);
-  max-width: 600px;
-  margin: 0 auto 36px;
-  line-height: 1.7;
-}
-
-.hero-location {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  font-size: 13px;
-  color: var(--dim);
-  letter-spacing: 0.05em;
-}
-.hero-location span { color: var(--muted); }
-.hero-location .sep { color: var(--accent); font-size: 18px; }
-
-.hero-cta {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  margin-top: 40px;
-  flex-wrap: wrap;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 24px;
-  border-radius: var(--radius);
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  transition: all 0.2s;
-  cursor: pointer;
-  border: none;
-}
-.btn-primary { background: var(--accent); color: #fff; }
-.btn-primary:hover { background: #3a6fe8; transform: translateY(-1px); }
-.btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
-.btn-outline:hover { border-color: var(--muted); background: rgba(255,255,255,0.03); }
-
-/* ── SECTIONS ────────────────────────────────────────────────────────────── */
-section {
-  padding: 100px 5%;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.section-label {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-
-h2.section-title {
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(32px, 4vw, 48px);
-  font-weight: 400;
-  color: #fff;
-  line-height: 1.1;
-  margin-bottom: 48px;
-}
-
-/* ── EXPERTISE CARDS ─────────────────────────────────────────────────────── */
-.cards-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
-
-@media (min-width:640px) and (max-width:959px) {
-  .cards-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .cards-grid .card:first-child { grid-column:1/-1; }
-}
-@media (min-width:960px) {
-  .cards-grid { grid-template-columns:repeat(6,minmax(0,1fr)); }
-  .cards-grid .card { grid-column:span 2; }
-  .cards-grid .card:nth-child(n+4) { grid-column:span 3; }
-}
-.hero-tagline { white-space:pre-line; }
-
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 28px;
-  transition: border-color 0.2s, transform 0.2s;
-}
-.card:hover { border-color: rgba(74,127,255,0.3); transform: translateY(-2px); }
-
-.card-icon {
-  font-size: 28px;
-  margin-bottom: 16px;
-  display: block;
-}
-
-.card-year {
-  font-size: 11px;
-  color: var(--gold);
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 8px;
-}
-
-h3.card-title {
-  font-size: 18px;
-  font-weight: 600;
-  color: #fff;
-  margin-bottom: 10px;
-  line-height: 1.3;
-}
-
-.card-desc {
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-.card-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 16px;
-}
-
-.tag {
-  font-size: 11px;
-  color: var(--accent);
-  background: rgba(74,127,255,0.08);
-  border: 1px solid rgba(74,127,255,0.2);
-  padding: 3px 9px;
-  border-radius: 3px;
-  letter-spacing: 0.03em;
-}
-
-/* ── PROJECTS ─────────────────────────────────────────────────────────────── */
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-  gap: 20px;
-}
-
-.proj-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  transition: border-color 0.2s, transform 0.2s;
-}
-.proj-card:hover { border-color: rgba(201,168,76,0.3); transform: translateY(-2px); }
-
-.proj-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.proj-name {
-  font-size: 20px;
-  font-weight: 600;
-  color: #fff;
-}
-
-.proj-link {
-  font-size: 11px;
-  color: var(--muted);
-  border: 1px solid var(--dim);
-  padding: 4px 10px;
-  border-radius: 3px;
-  transition: all 0.2s;
-  letter-spacing: 0.05em;
-}
-.proj-link:hover { border-color: var(--gold); color: var(--gold); }
-
-.proj-status {
-  font-size: 11px;
-  color: var(--yellow);
-  border: 1px dashed rgba(234,179,8,0.4);
-  padding: 4px 10px;
-  border-radius: 3px;
-  letter-spacing: 0.05em;
-  white-space: nowrap;
-}
-
-.proj-desc {
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-/* ── CONTACT ─────────────────────────────────────────────────────────────── */
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.contact-item {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 24px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-
-.contact-label {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.contact-value {
-  font-size: 16px;
-  font-weight: 500;
-  color: #fff;
-}
-
-.contact-sub {
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.contact-link {
-  font-size: 16px;
-  font-weight: 500;
-  color: var(--accent);
-  transition: color 0.2s;
-}
-.contact-link:hover { color: #7aa8ff; }
-
-/* ── DIVIDER ─────────────────────────────────────────────────────────────── */
-.section-divider {
-  width: 100%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--border), transparent);
-  margin: 0 auto;
-  max-width: 1200px;
-}
-
-/* ── FOOTER ──────────────────────────────────────────────────────────────── */
-/* ── SOCIAL ──────────────────────────────────────────────────────────────── */
-.social-row {
-  display: flex;
-  gap: 12px;
-  margin-top: 28px;
-  flex-wrap: wrap;
-}
-
-.social-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 16px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--muted);
-  transition: all 0.2s;
-}
-.social-link:hover { border-color: var(--gold); color: var(--text); }
-.social-link svg { width: 16px; height: 16px; fill: currentColor; flex-shrink: 0; }
-
-footer {
-  padding: 40px 5%;
-  text-align: center;
-  font-size: 12px;
-  color: var(--dim);
-  border-top: 1px solid var(--border);
-}
-
-.footer-social {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  margin-bottom: 16px;
-}
-.footer-social a {
-  color: var(--dim);
-  transition: color 0.2s;
-  display: flex;
-  align-items: center;
-}
-.footer-social a:hover { color: var(--muted); }
-.footer-social svg { width: 18px; height: 18px; fill: currentColor; }
-
-footer a { color: var(--muted); transition: color 0.2s; }
-footer a:hover { color: var(--text); }
-
-/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
-@media (max-width: 768px) {
-  nav { padding: 0 4%; }
-  .nav-links { display: none; }
-
-  section { padding: 72px 4%; }
-}
-
-@media (max-width: 480px) {
-  .hero-cta { flex-direction: column; align-items: center; }
-}
-
-html { scroll-padding-top: 78px; }
-.nav-logo { display:flex; align-items:center; }
-.nav-logo img { margin-right:10px; }
-#hero { gap: clamp(32px,6vw,100px); min-height: min(92svh,900px); }
-.portrait { width:min(36vw,420px); flex:none; border-radius:24px; box-shadow:0 0 90px #ab142331; }
-.portrait img { display:block; width:100%; height:auto; border-radius:inherit; }
-.hero-tagline { color:#c5d0e2; }
-.proj-header { flex-wrap:wrap; gap:10px; }
-@media (min-width:901px) {
-  .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  #hero { text-align:left; }
-  .hero-location,.hero-cta { justify-content:flex-start; }
-  h1.hero-name { font-size:min(6.2vw,78px); }
-  #hero > div { max-width:min(48vw,600px); }
-}
-@media (max-width:900px) {
-  #hero { flex-direction:column-reverse; padding:98px 5% 56px; gap:22px; }
-  .portrait { width:clamp(144px,39vw,235px); }
-  h1.hero-name { justify-content:center; }
-  .hero-tag,.hero-tagline,h1.hero-name { margin-bottom:16px; }
-  .hero-cta { margin-top:22px; }
-}
-@media (max-width:600px) {
-  .nav-logo { font-size:18px; }
-  .lang-switcher { margin-left:8px; }
-  .hero-location { flex-wrap:wrap; gap:5px; font-size:12px; }
-}
-</style>
+<link rel="stylesheet" href="/profile.css">
 </head>
 <body>
+
 
 <!-- ── NAV ──────────────────────────────────────────────────────────────────── -->
 <nav>
   <a class="nav-logo" href="#hero"><img src="/mt-logo.webp" width="36" height="36" alt="">M<span>.</span>Telani</a>
   <ul class="nav-links">
-    <li><a href="#expertise" data-i18n="nav_expertise">Expertise</a></li>
-    <li><a href="#projects"  data-i18n="nav_projects">Projects</a></li>
-    <li><a href="#contact"   data-i18n="nav_contact">Contact</a></li>
+    <li><a href="#expertise" >Expertise</a></li>
+    <li><a href="#projects"  >Projects</a></li>
+    <li><a href="#contact"   >Contact</a></li>
   </ul>
   <div class="lang-switcher">
-    <button class="lang-btn active" data-lang="en">EN</button>
-    <button class="lang-btn"        data-lang="it">IT</button>
-    <button class="lang-btn"        data-lang="ru">RU</button>
+    <a class="lang-btn active" lang="en" hreflang="en" href="/">EN</a>
+<a class="lang-btn" lang="it" hreflang="it" href="/it/">IT</a>
+<a class="lang-btn" lang="ru" hreflang="ru" href="/ru/">RU</a>
   </div>
 </nav>
 
 <!-- ── HERO ─────────────────────────────────────────────────────────────────── -->
 <section id="hero">
   <div>
-    <div class="hero-tag" data-i18n="hero_tag">AI · IT · Business</div>
-    <h1 class="hero-name"><img src="/mt-logo.webp" width="80" height="80" alt=""><span data-i18n="hero_name">Mauro Telani</span></h1>
-    <p class="hero-tagline" data-i18n="hero_tagline">I develop autonomous AI bots to automate business operations, sales and investment workflows in crypto and stock markets. I also specialize in cybersecurity, secure communications, software and web development, SEO and social media marketing.
+    <div class="hero-tag" >AI · IT · Business</div>
+    <h1 class="hero-name"><img src="/mt-logo.webp" width="80" height="80" alt=""><span >Mauro Telani</span></h1>
+    <p class="hero-tagline" >I develop autonomous AI bots to automate business operations, sales and investment workflows in crypto and stock markets. I also specialize in cybersecurity, secure communications, software and web development, SEO and social media marketing.
 
 Based in Minsk since 1996, I help companies manage local operations in Belarus and handle imports and exports between Belarus and the EU.</p>
     <div class="hero-location">
@@ -580,8 +97,8 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
       <span>Reggio Emilia, Italy</span>
     </div>
     <div class="hero-cta">
-      <a href="#contact" class="btn btn-primary" data-i18n="hero_cta_contact">Get in touch</a>
-      <a href="#expertise" class="btn btn-outline" data-i18n="hero_cta_expertise">Expertise</a>
+      <a href="#contact" class="btn btn-primary" >Get in touch</a>
+      <a href="#expertise" class="btn btn-outline" >Expertise</a>
     </div>
   </div>
   <div class="portrait"><img src="/mauro-telani-neon.webp" width="1254" height="1254" alt="Mauro Telani" fetchpriority="high"></div>
@@ -591,18 +108,16 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
 <!-- ── EXPERTISE ────────────────────────────────────────────────────────────── -->
 <section id="expertise">
-  <div class="section-label" data-i18n="exp_label">Expertise</div>
-  <h2 class="section-title" data-i18n="exp_title">What I do</h2>
+  <div class="section-label" >Expertise</div>
+  <h2 class="section-title" >What I do</h2>
 
   <div class="cards-grid">
 
     <div class="card">
       <span class="card-icon">🇧🇾</span>
-      <div class="card-year" data-i18n="exp_belarus_year">Since 1996</div>
-      <h3 class="card-title" data-i18n="exp_belarus_title">Belarus Expert</h3>
-      <p class="card-desc" data-i18n="exp_belarus_desc">
-        Based in Minsk since 1996. In-depth knowledge of EU sanctions and their operational impact on suppliers, payments, and supply chains.
-      </p>
+      <div class="card-year" >Since 1996</div>
+      <h3 class="card-title" >Belarus Expert</h3>
+      <p class="card-desc" >Based in Minsk since 1996. In-depth knowledge of EU sanctions and their operational impact on suppliers, payments, and supply chains.</p>
       <div class="card-tags">
         <span class="tag">EU Sanctions</span>
         <span class="tag">Supply Chain</span>
@@ -612,11 +127,9 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
     <div class="card">
       <span class="card-icon">🏢</span>
-      <div class="card-year" data-i18n="exp_business_year">&nbsp;</div>
-      <h3 class="card-title" data-i18n="exp_business_title">Business Consulting</h3>
-      <p class="card-desc" data-i18n="exp_business_desc">
-        Business setup &amp; management consulting in Belarus and Italy (selected sectors): from feasibility and permits to operations and scale-up.
-      </p>
+      <div class="card-year" > </div>
+      <h3 class="card-title" >Business Consulting</h3>
+      <p class="card-desc" >Business setup &amp; management consulting in Belarus and Italy (selected sectors): from feasibility and permits to operations and scale-up.</p><a class="detail" href="/business-investment-belarus/">Business and investment in Minsk, Belarus →</a>
       <div class="card-tags">
         <span class="tag">Belarus</span>
         <span class="tag">Italy</span>
@@ -626,9 +139,9 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
     <div class="card">
       <span class="card-icon">💻</span>
-      <div class="card-year" data-i18n="exp_it_year">Since 1995</div>
-      <h3 class="card-title" data-i18n="exp_it_title">Cybersecurity and Web Development</h3>
-      <p class="card-desc" data-i18n="exp_it_desc">I develop websites and software, integrate APIs and help companies protect their systems and reach customers through search and social media.</p>
+      <div class="card-year" >Since 1995</div>
+      <h3 class="card-title" >Cybersecurity and Web Development</h3>
+      <p class="card-desc" >I develop websites and software, integrate APIs and help companies protect their systems and reach customers through search and social media.</p><a class="detail" href="/software-development-minsk/">Software development and AI in Minsk, Belarus →</a>
       <div class="card-tags">
         <span class="tag">Architecture</span>
         <span class="tag">APIs</span>
@@ -638,11 +151,9 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
     <div class="card">
       <span class="card-icon">⛓️</span>
-      <div class="card-year" data-i18n="exp_blockchain_year">&nbsp;</div>
-      <h3 class="card-title" data-i18n="exp_blockchain_title">Blockchain &amp; Tokens</h3>
-      <p class="card-desc" data-i18n="exp_blockchain_desc">
-        Bitcoin, Ethereum, Solana, BNB Chain: token issuance &amp; management, treasury, automations, and technical best practices.
-      </p>
+      <div class="card-year" > </div>
+      <h3 class="card-title" >Blockchain &amp; Tokens</h3>
+      <p class="card-desc" >Bitcoin, Ethereum, Solana, BNB Chain: token issuance &amp; management, treasury, automations, and technical best practices.</p>
       <div class="card-tags">
         <span class="tag">Solana</span>
         <span class="tag">Ethereum</span>
@@ -653,9 +164,9 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
     <div class="card">
       <span class="card-icon">🤖</span>
-      <div class="card-year" data-i18n="exp_ai_year">&nbsp;</div>
-      <h3 class="card-title" data-i18n="exp_ai_title">AI Automation and Autonomous Bots</h3>
-      <p class="card-desc" data-i18n="exp_ai_desc">I integrate AI into sales, logistics and production processes. I also build autonomous bots to automate investment workflows in crypto and stock markets.</p>
+      <div class="card-year" > </div>
+      <h3 class="card-title" >AI Automation and Autonomous Bots</h3>
+      <p class="card-desc" >I integrate AI into sales, logistics and production processes. I also build autonomous bots to automate investment workflows in crypto and stock markets.</p>
       <div class="card-tags">
         <span class="tag">Industry 4.0</span>
         <span class="tag">Process Automation</span>
@@ -667,8 +178,8 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
     <div class="card">
       <span class="card-icon" aria-hidden="true">🏠</span>
       <div class="card-year">&nbsp;</div>
-      <h3 class="card-title" data-i18n="exp_home_title">Small-scale Automation for Business and Home</h3>
-      <p class="card-desc" data-i18n="exp_home_desc">I use Home Assistant to connect sensors and devices in offices, shops and homes. I automate lighting and climate control, track energy use and set up alerts for unusual readings.</p>
+      <h3 class="card-title" >Small-scale Automation for Business and Home</h3>
+      <p class="card-desc" >I use Home Assistant to connect sensors and devices in offices, shops and homes. I automate lighting and climate control, track energy use and set up alerts for unusual readings.</p>
       <div class="card-tags">
         <span class="tag">Home Assistant</span>
         <span class="tag">IoT</span>
@@ -678,8 +189,8 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
     <div class="card">
       <span class="card-icon" aria-hidden="true">🎵</span>
       <div class="card-year">&nbsp;</div>
-      <h3 class="card-title" data-i18n="exp_music_title">Music and Entertainment</h3>
-      <p class="card-desc" data-i18n="exp_music_desc">I write and produce songs and develop entertainment projects for audiences in Russia and Belarus. I also handle music marketing, digital distribution and rights management on major streaming platforms.</p>
+      <h3 class="card-title" >Music and Entertainment</h3>
+      <p class="card-desc" >I write and produce songs and develop entertainment projects for audiences in Russia and Belarus. I also handle music marketing, digital distribution and rights management on major streaming platforms.</p><a class="detail" href="/music-production-belarus/">Music production and promotion in Belarus →</a>
       <div class="card-tags">
         <a class="proj-link" href="#music">BELAROSSA ↓</a>
       </div>
@@ -692,8 +203,8 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
 <!-- ── PROJECTS ──────────────────────────────────────────────────────────────── -->
 <section id="projects">
-  <div class="section-label" data-i18n="proj_label">Portfolio</div>
-  <h2 class="section-title" data-i18n="proj_title">Personal Projects</h2>
+  <div class="section-label" >Portfolio</div>
+  <h2 class="section-title" >Personal Projects</h2>
 
   <div class="projects-grid">
 
@@ -702,9 +213,7 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
         <div class="proj-name">BelarusVC</div>
         <a href="https://belarusvc.com" target="_blank" rel="noopener" class="proj-link">belarusvc.com ↗</a>
       </div>
-      <p class="proj-desc" data-i18n="proj_belarusvc_desc">
-        Belarus venture capital and business development platform.
-      </p>
+      <p class="proj-desc" >Platform for expats: life in Belarus, venture capital and business development.</p>
       <div class="card-tags">
         <span class="tag">Belarus</span>
         <span class="tag">Venture Capital</span>
@@ -716,7 +225,7 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
         <div class="proj-name">BELAROSSA</div>
         <a href="https://belarossa.com/" target="_blank" rel="noopener" class="proj-link">belarossa.com ↗</a>
       </div>
-      <p class="proj-desc" data-i18n="proj_bellarossa_desc">BELAROSSA is my Russian-language pop and dance project. I write and produce the songs and manage their promotion and distribution.</p>
+      <p class="proj-desc" >BELAROSSA is my Russian-language pop and dance project. I write and produce the songs and manage their promotion and distribution.</p>
       <div class="card-tags">
         <span class="tag">Pop</span>
         <span class="tag">Dance</span>
@@ -728,9 +237,7 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
         <div class="proj-name">SOL Trader</div>
         <a href="https://github.com/tc001mt/sol-trader" target="_blank" rel="noopener" class="proj-link">GitHub ↗</a>
       </div>
-      <p class="proj-desc" data-i18n="proj_bot_desc">
-        AI-powered autonomous trading bot on Solana.
-      </p>
+      <p class="proj-desc" >AI-powered autonomous trading bot on Solana.</p>
       <div class="card-tags">
         <span class="tag">Solana</span>
         <span class="tag">AI Trading</span>
@@ -742,11 +249,9 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
     <div class="proj-card">
       <div class="proj-header">
         <div class="proj-name">Shitcoin Hunter</div>
-        <span class="proj-status" data-i18n="proj_hunter_status">Alpha · Testing</span>
+        <span class="proj-status" >Alpha · Testing</span>
       </div>
-      <p class="proj-desc" data-i18n="proj_hunter_desc">
-        Standalone bot hunting Solana memecoins by volume spikes and momentum. Currently in development — alpha version under testing, will be released once stable enough.
-      </p>
+      <p class="proj-desc" >Standalone bot hunting Solana memecoins by volume spikes and momentum. Currently in development — alpha version under testing, will be released once stable enough.</p>
       <div class="card-tags">
         <span class="tag">Solana</span>
         <span class="tag">Memecoins</span>
@@ -761,21 +266,21 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
 
 <!-- ── CONTACT ───────────────────────────────────────────────────────────────── -->
 <section id="contact">
-  <div class="section-label" data-i18n="contact_label">Contact</div>
-  <h2 class="section-title" data-i18n="contact_title">Get in touch</h2>
+  <div class="section-label" >Contact</div>
+  <h2 class="section-title" >Get in touch</h2>
 
   <div class="contact-grid">
 
     <div class="contact-item">
-      <span class="contact-label" data-i18n="contact_it_label">Italy · WhatsApp</span>
+      <span class="contact-label" >Italy · WhatsApp</span>
       <a href="https://wa.me/393711165658" class="contact-link">+39 371 116 5658</a>
-      <span class="contact-sub" data-i18n="contact_msg_only">message only, no calls</span>
+      <span class="contact-sub" >message only, no calls</span>
     </div>
 
     <div class="contact-item">
-      <span class="contact-label" data-i18n="contact_by_label">Belarus · Viber</span>
+      <span class="contact-label" >Belarus · Viber</span>
       <a href="viber://chat?number=%2B375257019125" class="contact-link">+375 25 701 9125</a>
-      <span class="contact-sub" data-i18n="contact_msg_only">message only, no calls</span>
+      <span class="contact-sub" >message only, no calls</span>
     </div>
 
     <div class="contact-item">
@@ -791,9 +296,9 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
     </div>
 
     <div class="contact-item">
-      <span class="contact-label" data-i18n="contact_location_label">Location</span>
-      <span class="contact-value" data-i18n="contact_location_value">Minsk · Reggio Emilia</span>
-      <span class="contact-sub" data-i18n="contact_location_sub">Belarus · Italy</span>
+      <span class="contact-label" >Location</span>
+      <span class="contact-value" >Minsk · Reggio Emilia</span>
+      <span class="contact-sub" >Belarus · Italy</span>
     </div>
 
   </div>
@@ -827,173 +332,8 @@ Based in Minsk since 1996, I help companies manage local operations in Belarus a
       <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
     </a>
   </div>
-  <p data-i18n="footer_copy">© 2026 Mauro Telani · Minsk, Belarus · Reggio Emilia, Italy</p>
+  <p >© 2026 Mauro Telani · Minsk, Belarus · Reggio Emilia, Italy</p>
 </footer>
 
-<script>
-// ── i18n ──────────────────────────────────────────────────────────────────────
-const T = {
-  en: {
-    nav_expertise:       "Expertise",
-    nav_projects:        "Projects",
-    nav_contact:         "Contact",
-    hero_name:           "Mauro Telani",
-    hero_tag:            "AI · IT · Business",
-    hero_tagline:        "I develop autonomous AI bots to automate business operations, sales and investment workflows in crypto and stock markets. I also specialize in cybersecurity, secure communications, software and web development, SEO and social media marketing.\n\nBased in Minsk since 1996, I help companies manage local operations in Belarus and handle imports and exports between Belarus and the EU.",
-    hero_cta_contact:    "Get in touch",
-    hero_cta_expertise:  "Expertise",
-    exp_label:           "Expertise",
-    exp_title:           "What I do",
-    exp_belarus_year:    "Since 1996",
-    exp_belarus_title:   "Belarus Expert",
-    exp_belarus_desc:    "Based in Minsk since 1996. In-depth knowledge of EU sanctions and their operational impact on suppliers, payments, and supply chains.",
-    exp_business_year:   " ",
-    exp_business_title:  "Business Consulting",
-    exp_business_desc:   "Business setup & management consulting in Belarus and Italy (selected sectors): from feasibility and permits to operations and scale-up.",
-    exp_it_year:         "Since 1995",
-    exp_it_title:        "Cybersecurity and Web Development",
-    exp_it_desc:         "I develop websites and software, integrate APIs and help companies protect their systems and reach customers through search and social media.",
-    exp_blockchain_year: " ",
-    exp_blockchain_title:"Blockchain & Tokens",
-    exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: token issuance & management, treasury, automations, and technical best practices.",
-    exp_ai_year:         " ",
-    exp_ai_title:        "AI Automation and Autonomous Bots",
-    exp_ai_desc:         "I integrate AI into sales, logistics and production processes. I also build autonomous bots to automate investment workflows in crypto and stock markets.",
-    exp_home_title: "Small-scale Automation for Business and Home",
-    exp_home_desc: "I use Home Assistant to connect sensors and devices in offices, shops and homes. I automate lighting and climate control, track energy use and set up alerts for unusual readings.",
-    exp_music_title: "Music and Entertainment",
-    exp_music_desc: "I write and produce songs and develop entertainment projects for audiences in Russia and Belarus. I also handle music marketing, digital distribution and rights management on major streaming platforms.",
-    proj_label:          "Portfolio",
-    proj_title:          "Personal Projects",
-    proj_belarusvc_desc: "Platform for expats: life in Belarus, venture capital and business development.",
-    proj_bellarossa_desc: "BELAROSSA is my Russian-language pop and dance project. I write and produce the songs and manage their promotion and distribution.",
-    proj_bot_desc:       "AI-powered autonomous trading bot on Solana.",
-    proj_hunter_status:  "Alpha · Testing",
-    proj_hunter_desc:    "Standalone bot hunting Solana memecoins by volume spikes and momentum. Currently in development — alpha version under testing, will be released once stable enough.",
-    contact_label:       "Contact",
-    contact_title:       "Get in touch",
-    contact_it_label:    "Italy · WhatsApp",
-    contact_by_label:    "Belarus · Viber",
-    contact_msg_only:    "message only, no calls",
-    contact_location_label: "Location",
-    contact_location_value: "Minsk · Reggio Emilia",
-    contact_location_sub:   "Belarus · Italy",
-    footer_copy:         "© 2026 Mauro Telani · Minsk, Belarus · Reggio Emilia, Italy",
-  },
-  it: {
-    nav_expertise:       "Competenze",
-    nav_projects:        "Progetti",
-    nav_contact:         "Contatti",
-    hero_name:           "Mauro Telani",
-    hero_tag:            "IA · IT · Impresa",
-    hero_tagline:        "Sviluppo bot autonomi basati sull’IA per automatizzare i processi aziendali, le attività commerciali e le operazioni di investimento in criptovalute e in borsa. Mi occupo anche di sicurezza informatica e delle comunicazioni, sviluppo di software e siti web, SEO e social media marketing.\n\nVivo a Minsk dal 1996 e affianco le aziende sul posto nella gestione delle attività in Bielorussia e dell’import-export tra la Bielorussia e l’Unione europea.",
-    hero_cta_contact:    "Contattami",
-    hero_cta_expertise:  "Competenze",
-    exp_label:           "Competenze",
-    exp_title:           "Cosa faccio",
-    exp_belarus_year:    "Dal 1996",
-    exp_belarus_title:   "Esperto Bielorussia",
-    exp_belarus_desc:    "A Minsk dal 1996. Profonda conoscenza delle sanzioni UE e del loro impatto operativo su fornitori, pagamenti e catene di approvvigionamento.",
-    exp_business_year:   " ",
-    exp_business_title:  "Consulenza Aziendale",
-    exp_business_desc:   "Consulenza per l'avvio e la gestione in Bielorussia e Italia (settori selezionati): dalla fattibilità e permessi alle operazioni e scale-up.",
-    exp_it_year:         "Dal 1995",
-    exp_it_title:        "Sicurezza informatica e sviluppo web",
-    exp_it_desc:         "Sviluppo siti web e software, integro API e aiuto le aziende a proteggere i sistemi e a raggiungere i clienti tramite i motori di ricerca e i social.",
-    exp_blockchain_year: " ",
-    exp_blockchain_title:"Blockchain & Token",
-    exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: emissione e gestione token, treasury, automazioni e best practice tecniche.",
-    exp_ai_year:         " ",
-    exp_ai_title:        "Automazione con IA e bot autonomi",
-    exp_ai_desc:         "Integro l’IA nei processi di vendita, logistica e produzione. Sviluppo anche bot autonomi per automatizzare le attività di investimento sui mercati azionari e delle criptovalute.",
-    exp_home_title: "Microautomazioni per aziende e casa",
-    exp_home_desc: "Con Home Assistant collego sensori e dispositivi in uffici, negozi e abitazioni. Automatizzo luci e climatizzazione, monitoro i consumi energetici e configuro avvisi in caso di anomalie.",
-    exp_music_title: "Musica e intrattenimento",
-    exp_music_desc: "Scrivo e produco canzoni e sviluppo progetti di intrattenimento per il pubblico russo e bielorusso. Seguo anche la promozione musicale, la distribuzione digitale e la gestione dei diritti sulle principali piattaforme di streaming.",
-    proj_label:          "Portfolio",
-    proj_title:          "Progetti personali",
-    proj_belarusvc_desc: "Piattaforma per expat: vita in Bielorussia, venture capital e sviluppo business.",
-    proj_bellarossa_desc: "BELAROSSA è il mio progetto pop e dance in lingua russa. Scrivo e produco i brani e ne curo la promozione e la distribuzione.",
-    proj_bot_desc:       "Bot di trading autonomo AI su Solana.",
-    proj_hunter_status:  "Alfa · In test",
-    proj_hunter_desc:    "Bot standalone per la caccia alle memecoin su Solana tramite picchi di volume e momentum. Attualmente in sviluppo — versione alfa in fase di test, verrà pubblicato appena sarà sufficientemente sicuro.",
-    contact_label:       "Contatti",
-    contact_title:       "Scrivimi",
-    contact_it_label:    "Italia · WhatsApp",
-    contact_by_label:    "Bielorussia · Viber",
-    contact_msg_only:    "solo messaggi, niente chiamate",
-    contact_location_label: "Sede",
-    contact_location_value: "Minsk · Reggio Emilia",
-    contact_location_sub:   "Bielorussia · Italia",
-    footer_copy:         "© 2026 Mauro Telani · Minsk, Bielorussia · Reggio Emilia, Italia",
-  },
-  ru: {
-    nav_expertise:       "Компетенции",
-    nav_projects:        "Проекты",
-    nav_contact:         "Контакты",
-    hero_name:           "Мауро Телани",
-    hero_tag:            "ИИ · ИТ · Бизнес",
-    hero_tagline:        "Разрабатываю автономных ИИ-ботов для автоматизации бизнес-процессов, продаж и инвестиционных операций на фондовом и криптовалютном рынках. Занимаюсь кибербезопасностью, защитой коммуникаций, разработкой ПО и сайтов, SEO и продвижением в соцсетях.\n\nС 1996 года живу в Минске. На месте помогаю компаниям вести бизнес в Беларуси и организовывать импорт и экспорт между Беларусью и ЕС.",
-    hero_cta_contact:    "Связаться",
-    hero_cta_expertise:  "Компетенции",
-    exp_label:           "Компетенции",
-    exp_title:           "Чем я занимаюсь",
-    exp_belarus_year:    "С 1996 года",
-    exp_belarus_title:   "Эксперт по Беларуси",
-    exp_belarus_desc:    "В Минске с 1996 года. Глубокое знание санкций ЕС и их операционного влияния на поставщиков, платежи и цепочки поставок.",
-    exp_business_year:   " ",
-    exp_business_title:  "Бизнес-консалтинг",
-    exp_business_desc:   "Консультации по открытию и управлению бизнесом в Беларуси и Италии (выбранные секторы): от технико-экономического обоснования до масштабирования.",
-    exp_it_year:         "С 1995 года",
-    exp_it_title:        "Информационная безопасность и веб-разработка",
-    exp_it_desc:         "Разрабатываю сайты и программы, интегрирую API, помогаю компаниям защищать системы и привлекать клиентов через поиск и соцсети.",
-    exp_blockchain_year: " ",
-    exp_blockchain_title:"Блокчейн и токены",
-    exp_blockchain_desc: "Bitcoin, Ethereum, Solana, BNB Chain: выпуск и управление токенами, казначейство, автоматизации и технические лучшие практики.",
-    exp_ai_year:         " ",
-    exp_ai_title:        "Автоматизация и автономные ИИ-боты",
-    exp_ai_desc:         "Внедряю ИИ в продажи, логистику и производство. Создаю автономных ботов для автоматизации инвестиционных операций на фондовом и криптовалютном рынках.",
-    exp_home_title: "Автоматизация повседневных задач для бизнеса и дома",
-    exp_home_desc: "С помощью Home Assistant объединяю датчики и устройства в офисах, магазинах и жилых помещениях. Автоматизирую освещение и управление климатом, настраиваю мониторинг энергопотребления и уведомления об отклонениях.",
-    exp_music_title: "Музыка и развлечения",
-    exp_music_desc: "Пишу и продюсирую песни, создаю развлекательные проекты для аудитории России и Беларуси. Занимаюсь продвижением музыки, цифровой дистрибуцией и управлением правами на крупнейших стриминговых платформах.",
-    proj_label:          "Портфолио",
-    proj_title:          "Личные проекты",
-    proj_belarusvc_desc: "Платформа для экспатов: жизнь в Беларуси, венчурный капитал и развитие бизнеса.",
-    proj_bellarossa_desc: "BELAROSSA — мой русскоязычный проект в жанрах поп и танцевальной музыки. Я пишу и продюсирую песни, занимаюсь их продвижением и дистрибуцией.",
-    proj_bot_desc:       "Автономный ИИ-бот для торговли на Solana.",
-    proj_hunter_status:  "Альфа · Тестируется",
-    proj_hunter_desc:    "Автономный бот для поиска мемкоинов Solana по всплескам объёма и импульсу. В настоящее время в разработке — тестируется альфа-версия, будет опубликован после достижения достаточной стабильности.",
-    contact_label:       "Контакты",
-    contact_title:       "Написать мне",
-    contact_it_label:    "Италия · WhatsApp",
-    contact_by_label:    "Беларусь · Viber",
-    contact_msg_only:    "только сообщения, без звонков",
-    contact_location_label: "Расположение",
-    contact_location_value: "Минск · Реджо-Эмилия",
-    contact_location_sub:   "Беларусь · Италия",
-    footer_copy:         "© 2025 Мауро Телани · Минск, Беларусь · Реджо-Эмилия, Италия",
-  }
-};
 
-let currentLang = 'en';
-
-function applyLang(lang) {
-  currentLang = lang;
-  const dict = T[lang];
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (dict[key] !== undefined) el.textContent = dict[key];
-  });
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
-  });
-  document.documentElement.setAttribute('lang', lang);
-}
-
-document.querySelectorAll('.lang-btn').forEach(btn => {
-  btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
-});
-</script>
-</body>
-</html>
+</body></html>
